@@ -1,0 +1,5 @@
+clean
+drive
+dont cry
+cry
+die
