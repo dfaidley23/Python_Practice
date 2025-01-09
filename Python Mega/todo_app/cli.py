@@ -4,9 +4,10 @@
 from modules import functions
 import time
 
-date = time.strftime("%b %d, %Y %H:%M:%S")
 
+date = time.strftime("%b %d, %Y %H:%M:%S")
 print("It is", date)
+
 
 while True:
     userAction = input("Type Add, Show, Edit, Complete, or Exit: ")
