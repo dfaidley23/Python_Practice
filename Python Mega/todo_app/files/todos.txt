@@ -2,5 +2,5 @@ clean
 drive
 dont cry
 cry
-die
 Master Python!
+dyingdying slowly
