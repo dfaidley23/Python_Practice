@@ -1,6 +1,12 @@
 from modules import functions
 import FreeSimpleGUI as fsg
 import time
+import os
+
+
+if not os.path.exists(""):
+    with open("todos.txt", "w") as file:
+        pass
 
 
 fsg.theme("Black")
