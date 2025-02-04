@@ -1,5 +1,3 @@
 clean
 drive
-dont cry
-cry
 Master Python!
